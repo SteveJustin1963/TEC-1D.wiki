@@ -13,6 +13,7 @@ Need upgrades
 * Segment display upgrade mod for 16, https://easyeda.com/editor#id=5fdd1f4658fb43529c655cc31d45da7a
 * variable Mhz Osc
 * keyboard expansions, https://github.com/SteveJustin1963/tec-KB
+* expansion socket
 * combine upgrades into one, https://easyeda.com/editor#id=22b1075920da421694a5e923162500b4|639e778dd17f4e11af8b6cd88074912d
 * BG Upgrades
  * TEC-1 PS2 keyboard interface, See BG
