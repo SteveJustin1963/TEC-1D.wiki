@@ -6,7 +6,7 @@
 
 ## Observe and Question 
 Need upgrades
-* accessable online schematic, https://easyeda.com/editor#id=f83d6e4345f549a7bd7ee7b231e8b4e3
+* online schematic, https://easyeda.com/editor#id=f83d6e4345f549a7bd7ee7b231e8b4e3
 * TEC-EMU-BG isse , lacking address and control lines, see chat with BG
 * mod for 8k ROM +56K RAM, https://easyeda.com/editor#id=f818b39834d74412ac7d368bd106747b|efe834a69422493a853d73672d879d46
 * mod for 16 Segment display
