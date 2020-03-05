@@ -11,7 +11,7 @@ https://easyeda.com/editor#id=f818b39834d74412ac7d368bd106747b|efe834a69422493a8
 
 ## TEC-1D mod for 16 Segment display
 https://github.com/SteveJustin1963/TEC-16-SEGMENT-LED
-https://easyeda.com/editor#id=5fdd1f4658fb43529c655cc31d45da7a
+
 
 ## TEC-1D mod for variable Mhz Osc
 https://github.com/SteveJustin1963/tec-OSC-VAR
