@@ -6,15 +6,16 @@
 
 ## Observe and Question 
 Need upgrades
-* online schematic, https://easyeda.com/editor#id=f83d6e4345f549a7bd7ee7b231e8b4e3
-* TEC-EMU-BG isse , lacking address and control lines, see chat with BG
-* mod for 8k ROM +56K RAM, https://easyeda.com/editor#id=f818b39834d74412ac7d368bd106747b|efe834a69422493a853d73672d879d46
-* mod for 16 Segment display
-https://easyeda.com/editor#id=5fdd1f4658fb43529c655cc31d45da7a
-* 16 Segment display, https://easyeda.com/editor#id=5fdd1f4658fb43529c655cc31d45da7a
+* schematic, standard TEC-1D, https://easyeda.com/editor#id=f83d6e4345f549a7bd7ee7b231e8b4e3
+* RAM/ROM upgrade, https://easyeda.com/editor#id=f818b39834d74412ac7d368bd106747b|efe834a69422493a853d73672d879d46
+* Segment display upgrade mod for 16, https://easyeda.com/editor#id=5fdd1f4658fb43529c655cc31d45da7a
 * variable Mhz Osc
 * keyboard expansions, https://github.com/SteveJustin1963/tec-KB
-* TEC-1 PS2 keyboard interface, See BG
+* combine upgrades into one, https://easyeda.com/editor#id=22b1075920da421694a5e923162500b4|639e778dd17f4e11af8b6cd88074912d
+* BG Upgrades
+ * TEC-1 PS2 keyboard interface, See BG
+ * TEC-EMU-BG issue, lacking address and control lines, see chat with BG
+
 
 ## Theory - testable
 
